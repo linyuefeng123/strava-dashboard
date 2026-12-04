@@ -358,7 +358,7 @@
       }
     ]
   },
-  "streak": 1,
+  "streak": 0,
   "weekly_trend": [
     {
       "week_num": 49,
@@ -516,5 +516,5 @@
       "moving_time_min": 120.0
     }
   ],
-  "last_updated": "2026-12-03T21:25:48.323193"
+  "last_updated": "2026-12-04T10:59:10.899002"
 }
