@@ -1,82 +1,82 @@
 {
   "current": {
-    "temperature": 27,
-    "weather_code": 0,
-    "description": "晴",
-    "icon": "*"
+    "temperature": 24,
+    "weather_code": 51,
+    "description": "小毛雨",
+    "icon": "."
   },
   "forecast": [
     {
-      "date": "2026-12-07",
-      "day_label": "周一",
-      "high": 27,
-      "low": 14,
-      "weather_code": 3,
-      "description": "阴",
-      "icon": "~",
-      "precip_prob": 37
-    },
-    {
       "date": "2026-12-08",
       "day_label": "周二",
-      "high": 14,
+      "high": 12,
       "low": 10,
-      "weather_code": 80,
-      "description": "小阵雨",
-      "icon": ".",
-      "precip_prob": 66
+      "weather_code": 81,
+      "description": "阵雨",
+      "icon": "|",
+      "precip_prob": 71
     },
     {
       "date": "2026-12-09",
       "day_label": "周三",
-      "high": 12,
+      "high": 11,
       "low": 7,
       "weather_code": 51,
       "description": "小毛雨",
       "icon": ".",
-      "precip_prob": 48
+      "precip_prob": 47
     },
     {
       "date": "2026-12-10",
       "day_label": "周四",
+      "high": 10,
+      "low": 6,
+      "weather_code": 3,
+      "description": "阴",
+      "icon": "~",
+      "precip_prob": 10
+    },
+    {
+      "date": "2026-12-11",
+      "day_label": "周五",
+      "high": 11,
+      "low": 6,
+      "weather_code": 53,
+      "description": "毛雨",
+      "icon": ".",
+      "precip_prob": 58
+    },
+    {
+      "date": "2026-12-12",
+      "day_label": "周六",
+      "high": 13,
+      "low": 7,
+      "weather_code": 51,
+      "description": "小毛雨",
+      "icon": ".",
+      "precip_prob": 47
+    },
+    {
+      "date": "2026-12-13",
+      "day_label": "周日",
+      "high": 12,
+      "low": 8,
+      "weather_code": 55,
+      "description": "大毛雨",
+      "icon": ".",
+      "precip_prob": 98
+    },
+    {
+      "date": "2026-12-14",
+      "day_label": "周一",
       "high": 9,
       "low": 5,
       "weather_code": 51,
       "description": "小毛雨",
       "icon": ".",
-      "precip_prob": 11
-    },
-    {
-      "date": "2026-12-11",
-      "day_label": "周五",
-      "high": 12,
-      "low": 7,
-      "weather_code": 53,
-      "description": "毛雨",
-      "icon": ".",
-      "precip_prob": 72
-    },
-    {
-      "date": "2026-12-12",
-      "day_label": "周六",
-      "high": 14,
-      "low": 7,
-      "weather_code": 51,
-      "description": "小毛雨",
-      "icon": ".",
-      "precip_prob": 62
-    },
-    {
-      "date": "2026-12-13",
-      "day_label": "周日",
-      "high": 11,
-      "low": 8,
-      "weather_code": 55,
-      "description": "大毛雨",
-      "icon": ".",
-      "precip_prob": 88
+      "precip_prob": 97
     }
   ],
-  "rain_alert": "! 周二/周三/周五/周六/周日 有雨，注意带伞",
-  "fetched_at": "2026-12-06T03:07:19.526131"
+  "rain_alert": "! 周二/周三/周五/周六/周日/周一 有雨，注意带伞",
+  "fetched_at": "2026-12-07T03:13:27.463800"
 }
