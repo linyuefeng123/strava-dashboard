@@ -2,8 +2,8 @@
   "annual_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 80.7,
-      "count": 107,
+      "time_hours": 80.8,
+      "count": 108,
       "calories": 0,
       "pr_count": 0
     },
@@ -39,8 +39,8 @@
   "weekly_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 1.0,
-      "count": 3
+      "time_hours": 1.1,
+      "count": 4
     }
   },
   "weekly_goals": [
@@ -59,7 +59,7 @@
     {
       "label": "Workouts",
       "target": 2,
-      "current": 3,
+      "current": 4,
       "pct": 100.0
     }
   ],
@@ -85,7 +85,7 @@
     {
       "label": "Workouts",
       "target": 100,
-      "current": 107,
+      "current": 108,
       "pct": 100.0
     }
   ],
@@ -311,7 +311,7 @@
       "workout": {
         "distance_km": 0.0,
         "time_hours": 1.9,
-        "count": 5
+        "count": 6
       }
     }
   },
@@ -358,7 +358,7 @@
       }
     ]
   },
-  "streak": 1,
+  "streak": 2,
   "weekly_trend": [
     {
       "week_num": 51,
@@ -436,6 +436,15 @@
   ],
   "recent_activities": [
     {
+      "id": 21383994365,
+      "name": "晨间锻炼 ☀️",
+      "sport_type": "WeightTraining",
+      "sport_icon": "[W]",
+      "distance_km": 0.0,
+      "date_short": "12/18",
+      "moving_time_min": 3.0
+    },
+    {
       "id": 21377610599,
       "name": "出差间隙练",
       "sport_type": "WeightTraining",
@@ -488,16 +497,7 @@
       "distance_km": 0.0,
       "date_short": "11/25",
       "moving_time_min": 31.0
-    },
-    {
-      "id": 21079238527,
-      "name": "MyWhoosh - 90 Minute Endurance",
-      "sport_type": "VirtualRide",
-      "sport_icon": "[B]",
-      "distance_km": 22.3,
-      "date_short": "11/22",
-      "moving_time_min": 45.0
     }
   ],
-  "last_updated": "2026-12-18T01:19:34.933549"
+  "last_updated": "2026-12-19T01:07:17.228817"
 }
