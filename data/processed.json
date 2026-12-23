@@ -2,10 +2,17 @@
   "annual_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 81.0,
-      "count": 109,
+      "time_hours": 81.1,
+      "count": 110,
       "calories": 0,
       "pr_count": 0
+    },
+    "run": {
+      "distance_km": 299.2,
+      "time_hours": 92.8,
+      "count": 58,
+      "calories": 1806,
+      "pr_count": 17
     },
     "ride": {
       "distance_km": 3617.3,
@@ -13,13 +20,6 @@
       "count": 196,
       "calories": 3122,
       "pr_count": 160
-    },
-    "run": {
-      "distance_km": 292.9,
-      "time_hours": 92.3,
-      "count": 57,
-      "calories": 1806,
-      "pr_count": 17
     },
     "walk": {
       "distance_km": 8.7,
@@ -39,7 +39,12 @@
   "weekly_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 0.2,
+      "time_hours": 0.4,
+      "count": 2
+    },
+    "run": {
+      "distance_km": 6.3,
+      "time_hours": 0.6,
       "count": 1
     }
   },
@@ -53,14 +58,14 @@
     {
       "label": "Run Distance",
       "target": 20,
-      "current": 0,
-      "pct": 0.0
+      "current": 6.3,
+      "pct": 31.5
     },
     {
       "label": "Workouts",
       "target": 2,
-      "current": 1,
-      "pct": 50.0
+      "current": 2,
+      "pct": 100.0
     }
   ],
   "annual_goals": [
@@ -73,8 +78,8 @@
     {
       "label": "Run Distance",
       "target": 800,
-      "current": 292.9,
-      "pct": 36.6
+      "current": 299.2,
+      "pct": 37.4
     },
     {
       "label": "Swim Distance",
@@ -85,7 +90,7 @@
     {
       "label": "Workouts",
       "target": 100,
-      "current": 109,
+      "current": 110,
       "pct": 100.0
     }
   ],
@@ -310,8 +315,13 @@
     "12": {
       "workout": {
         "distance_km": 0.0,
-        "time_hours": 2.2,
-        "count": 7
+        "time_hours": 2.3,
+        "count": 8
+      },
+      "run": {
+        "distance_km": 6.3,
+        "time_hours": 0.6,
+        "count": 1
       }
     }
   },
@@ -358,12 +368,18 @@
       }
     ]
   },
-  "streak": 1,
+  "streak": 2,
   "weekly_trend": [
     {
       "week_num": 52,
       "start_date": "2026-12-21",
-      "sports": {}
+      "sports": {
+        "run": {
+          "distance_km": 6.3,
+          "time_hours": 0.6,
+          "count": 1
+        }
+      }
     },
     {
       "week_num": 51,
@@ -430,6 +446,24 @@
   ],
   "recent_activities": [
     {
+      "id": 21438110356,
+      "name": "晨间锻炼 ☀️",
+      "sport_type": "WeightTraining",
+      "sport_icon": "[W]",
+      "distance_km": 0.0,
+      "date_short": "12/23",
+      "moving_time_min": 8.0
+    },
+    {
+      "id": 21427401985,
+      "name": "午间跑步",
+      "sport_type": "Run",
+      "sport_icon": "[R]",
+      "distance_km": 6.3,
+      "date_short": "12/22",
+      "moving_time_min": 33.0
+    },
+    {
       "id": 21426179435,
       "name": "晨间锻炼 ☀️",
       "sport_type": "WeightTraining",
@@ -473,25 +507,7 @@
       "distance_km": 0.0,
       "date_short": "12/14",
       "moving_time_min": 44.0
-    },
-    {
-      "id": 21306222132,
-      "name": "午间锻炼💪",
-      "sport_type": "WeightTraining",
-      "sport_icon": "[W]",
-      "distance_km": 0.0,
-      "date_short": "12/11",
-      "moving_time_min": 49.0
-    },
-    {
-      "id": 21202397267,
-      "name": "深夜锻炼 🌙",
-      "sport_type": "WeightTraining",
-      "sport_icon": "[W]",
-      "distance_km": 0.0,
-      "date_short": "12/2",
-      "moving_time_min": 2.0
     }
   ],
-  "last_updated": "2026-12-22T03:12:07.008718"
+  "last_updated": "2026-12-23T02:03:55.173719"
 }
