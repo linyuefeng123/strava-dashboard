@@ -2,8 +2,8 @@
   "annual_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 81.5,
-      "count": 111,
+      "time_hours": 81.6,
+      "count": 112,
       "calories": 0,
       "pr_count": 0
     },
@@ -39,8 +39,8 @@
   "weekly_summary": {
     "workout": {
       "distance_km": 0.0,
-      "time_hours": 0.8,
-      "count": 3
+      "time_hours": 0.9,
+      "count": 4
     },
     "run": {
       "distance_km": 6.3,
@@ -64,7 +64,7 @@
     {
       "label": "Workouts",
       "target": 2,
-      "current": 3,
+      "current": 4,
       "pct": 100.0
     }
   ],
@@ -90,7 +90,7 @@
     {
       "label": "Workouts",
       "target": 100,
-      "current": 111,
+      "current": 112,
       "pct": 100.0
     }
   ],
@@ -315,8 +315,8 @@
     "12": {
       "workout": {
         "distance_km": 0.0,
-        "time_hours": 2.7,
-        "count": 9
+        "time_hours": 2.8,
+        "count": 10
       },
       "run": {
         "distance_km": 6.3,
@@ -368,7 +368,7 @@
       }
     ]
   },
-  "streak": 2,
+  "streak": 1,
   "weekly_trend": [
     {
       "week_num": 52,
@@ -446,6 +446,15 @@
   ],
   "recent_activities": [
     {
+      "id": 21459534035,
+      "name": "晨间锻炼 ☀️",
+      "sport_type": "WeightTraining",
+      "sport_icon": "[W]",
+      "distance_km": 0.0,
+      "date_short": "12/25",
+      "moving_time_min": 6.0
+    },
+    {
       "id": 21440499841,
       "name": "午间锻炼💪",
       "sport_type": "WeightTraining",
@@ -498,16 +507,7 @@
       "distance_km": 0.0,
       "date_short": "12/17",
       "moving_time_min": 4.0
-    },
-    {
-      "id": 21348406692,
-      "name": "晨间锻炼 ☀️",
-      "sport_type": "WeightTraining",
-      "sport_icon": "[W]",
-      "distance_km": 0.0,
-      "date_short": "12/15",
-      "moving_time_min": 14.0
     }
   ],
-  "last_updated": "2026-12-24T02:20:51.717062"
+  "last_updated": "2026-12-25T02:19:05.729775"
 }
