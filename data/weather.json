@@ -1,26 +1,16 @@
 {
   "current": {
-    "temperature": 7,
+    "temperature": 0,
     "weather_code": 0,
     "description": "晴",
     "icon": "*"
   },
   "forecast": [
     {
-      "date": "2026-12-26",
-      "day_label": "周六",
-      "high": 2,
-      "low": -3,
-      "weather_code": 3,
-      "description": "阴",
-      "icon": "~",
-      "precip_prob": 0
-    },
-    {
       "date": "2026-12-27",
       "day_label": "周日",
       "high": 4,
-      "low": -5,
+      "low": -4,
       "weather_code": 0,
       "description": "晴",
       "icon": "*",
@@ -31,8 +21,8 @@
       "day_label": "周一",
       "high": 10,
       "low": -1,
-      "weather_code": 3,
-      "description": "阴",
+      "weather_code": 2,
+      "description": "多云",
       "icon": "~",
       "precip_prob": 0
     },
@@ -49,34 +39,44 @@
     {
       "date": "2026-12-30",
       "day_label": "周三",
-      "high": 12,
-      "low": 5,
-      "weather_code": 53,
-      "description": "毛雨",
-      "icon": ".",
-      "precip_prob": 23
-    },
-    {
-      "date": "2026-12-31",
-      "day_label": "周四",
-      "high": 13,
+      "high": 11,
       "low": 6,
       "weather_code": 51,
       "description": "小毛雨",
       "icon": ".",
-      "precip_prob": 31
+      "precip_prob": 59
+    },
+    {
+      "date": "2026-12-31",
+      "day_label": "周四",
+      "high": 14,
+      "low": 3,
+      "weather_code": 51,
+      "description": "小毛雨",
+      "icon": ".",
+      "precip_prob": 64
     },
     {
       "date": "2027-01-01",
       "day_label": "周五",
-      "high": 10,
-      "low": -4,
+      "high": 7,
+      "low": -3,
       "weather_code": 3,
       "description": "阴",
       "icon": "~",
-      "precip_prob": 6
+      "precip_prob": 3
+    },
+    {
+      "date": "2027-01-02",
+      "day_label": "周六",
+      "high": 5,
+      "low": -4,
+      "weather_code": 1,
+      "description": "大部晴",
+      "icon": "*",
+      "precip_prob": 0
     }
   ],
-  "rain_alert": "",
-  "fetched_at": "2026-12-25T02:19:06.007839"
+  "rain_alert": "! 周三/周四 有雨，注意带伞",
+  "fetched_at": "2026-12-26T02:09:53.307018"
 }
