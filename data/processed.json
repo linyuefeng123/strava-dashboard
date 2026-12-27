@@ -1,5 +1,12 @@
 {
   "annual_summary": {
+    "ride": {
+      "distance_km": 3634.4,
+      "time_hours": 138.2,
+      "count": 197,
+      "calories": 3122,
+      "pr_count": 160
+    },
     "workout": {
       "distance_km": 0.0,
       "time_hours": 81.6,
@@ -13,13 +20,6 @@
       "count": 58,
       "calories": 1806,
       "pr_count": 17
-    },
-    "ride": {
-      "distance_km": 3617.3,
-      "time_hours": 137.4,
-      "count": 196,
-      "calories": 3122,
-      "pr_count": 160
     },
     "walk": {
       "distance_km": 8.7,
@@ -37,6 +37,11 @@
     }
   },
   "weekly_summary": {
+    "ride": {
+      "distance_km": 17.1,
+      "time_hours": 0.8,
+      "count": 1
+    },
     "workout": {
       "distance_km": 0.0,
       "time_hours": 0.9,
@@ -52,8 +57,8 @@
     {
       "label": "Ride Distance",
       "target": 100,
-      "current": 0,
-      "pct": 0.0
+      "current": 17.1,
+      "pct": 17.1
     },
     {
       "label": "Run Distance",
@@ -72,8 +77,8 @@
     {
       "label": "Ride Distance",
       "target": 5000,
-      "current": 3617.3,
-      "pct": 72.3
+      "current": 3634.4,
+      "pct": 72.7
     },
     {
       "label": "Run Distance",
@@ -313,6 +318,11 @@
       }
     },
     "12": {
+      "ride": {
+        "distance_km": 17.1,
+        "time_hours": 0.8,
+        "count": 1
+      },
       "workout": {
         "distance_km": 0.0,
         "time_hours": 2.8,
@@ -368,12 +378,17 @@
       }
     ]
   },
-  "streak": 1,
+  "streak": 2,
   "weekly_trend": [
     {
       "week_num": 52,
       "start_date": "2026-12-21",
       "sports": {
+        "ride": {
+          "distance_km": 17.1,
+          "time_hours": 0.8,
+          "count": 1
+        },
         "run": {
           "distance_km": 6.3,
           "time_hours": 0.6,
@@ -446,6 +461,15 @@
   ],
   "recent_activities": [
     {
+      "id": 21473637199,
+      "name": "MyWhoosh - 200",
+      "sport_type": "VirtualRide",
+      "sport_icon": "[B]",
+      "distance_km": 17.1,
+      "date_short": "12/26",
+      "moving_time_min": 47.0
+    },
+    {
       "id": 21459534035,
       "name": "晨间锻炼 ☀️",
       "sport_type": "WeightTraining",
@@ -498,16 +522,7 @@
       "distance_km": 0.0,
       "date_short": "12/18",
       "moving_time_min": 3.0
-    },
-    {
-      "id": 21377610599,
-      "name": "出差间隙练",
-      "sport_type": "WeightTraining",
-      "sport_icon": "[W]",
-      "distance_km": 0.0,
-      "date_short": "12/17",
-      "moving_time_min": 4.0
     }
   ],
-  "last_updated": "2026-12-26T02:09:53.090926"
+  "last_updated": "2026-12-27T01:19:37.649697"
 }
