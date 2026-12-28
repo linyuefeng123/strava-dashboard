@@ -1,9 +1,9 @@
 {
   "annual_summary": {
     "ride": {
-      "distance_km": 3634.4,
-      "time_hours": 138.2,
-      "count": 197,
+      "distance_km": 3654.4,
+      "time_hours": 139.0,
+      "count": 198,
       "calories": 3122,
       "pr_count": 160
     },
@@ -36,49 +36,33 @@
       "pr_count": 0
     }
   },
-  "weekly_summary": {
-    "ride": {
-      "distance_km": 17.1,
-      "time_hours": 0.8,
-      "count": 1
-    },
-    "workout": {
-      "distance_km": 0.0,
-      "time_hours": 0.9,
-      "count": 4
-    },
-    "run": {
-      "distance_km": 6.3,
-      "time_hours": 0.6,
-      "count": 1
-    }
-  },
+  "weekly_summary": {},
   "weekly_goals": [
     {
       "label": "Ride Distance",
       "target": 100,
-      "current": 17.1,
-      "pct": 17.1
+      "current": 0,
+      "pct": 0.0
     },
     {
       "label": "Run Distance",
       "target": 20,
-      "current": 6.3,
-      "pct": 31.5
+      "current": 0,
+      "pct": 0.0
     },
     {
       "label": "Workouts",
       "target": 2,
-      "current": 4,
-      "pct": 100.0
+      "current": 0,
+      "pct": 0.0
     }
   ],
   "annual_goals": [
     {
       "label": "Ride Distance",
       "target": 5000,
-      "current": 3634.4,
-      "pct": 72.7
+      "current": 3654.4,
+      "pct": 73.1
     },
     {
       "label": "Run Distance",
@@ -319,9 +303,9 @@
     },
     "12": {
       "ride": {
-        "distance_km": 17.1,
-        "time_hours": 0.8,
-        "count": 1
+        "distance_km": 37.2,
+        "time_hours": 1.6,
+        "count": 2
       },
       "workout": {
         "distance_km": 0.0,
@@ -378,16 +362,21 @@
       }
     ]
   },
-  "streak": 2,
+  "streak": 3,
   "weekly_trend": [
+    {
+      "week_num": 53,
+      "start_date": "2026-12-28",
+      "sports": {}
+    },
     {
       "week_num": 52,
       "start_date": "2026-12-21",
       "sports": {
         "ride": {
-          "distance_km": 17.1,
-          "time_hours": 0.8,
-          "count": 1
+          "distance_km": 37.2,
+          "time_hours": 1.6,
+          "count": 2
         },
         "run": {
           "distance_km": 6.3,
@@ -436,30 +425,18 @@
       "week_num": 46,
       "start_date": "2026-11-09",
       "sports": {}
-    },
-    {
-      "week_num": 45,
-      "start_date": "2026-11-02",
-      "sports": {
-        "ride": {
-          "distance_km": 14.5,
-          "time_hours": 0.6,
-          "count": 1
-        },
-        "walk": {
-          "distance_km": 1.0,
-          "time_hours": 0.1,
-          "count": 1
-        },
-        "run": {
-          "distance_km": 12.0,
-          "time_hours": 0.9,
-          "count": 1
-        }
-      }
     }
   ],
   "recent_activities": [
+    {
+      "id": 21481062327,
+      "name": "MyWhoosh - 200",
+      "sport_type": "VirtualRide",
+      "sport_icon": "[B]",
+      "distance_km": 20.1,
+      "date_short": "12/27",
+      "moving_time_min": 50.0
+    },
     {
       "id": 21473637199,
       "name": "MyWhoosh - 200",
@@ -513,16 +490,7 @@
       "distance_km": 0.0,
       "date_short": "12/22",
       "moving_time_min": 14.0
-    },
-    {
-      "id": 21383994365,
-      "name": "晨间锻炼 ☀️",
-      "sport_type": "WeightTraining",
-      "sport_icon": "[W]",
-      "distance_km": 0.0,
-      "date_short": "12/18",
-      "moving_time_min": 3.0
     }
   ],
-  "last_updated": "2026-12-27T01:19:37.649697"
+  "last_updated": "2026-12-28T01:59:50.095055"
 }
