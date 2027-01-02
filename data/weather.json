@@ -1,21 +1,11 @@
 {
   "current": {
-    "temperature": 0,
-    "weather_code": 3,
-    "description": "阴",
-    "icon": "~"
+    "temperature": 3,
+    "weather_code": 0,
+    "description": "晴",
+    "icon": "*"
   },
   "forecast": [
-    {
-      "date": "2027-01-02",
-      "day_label": "周六",
-      "high": 5,
-      "low": -3,
-      "weather_code": 3,
-      "description": "阴",
-      "icon": "~",
-      "precip_prob": 0
-    },
     {
       "date": "2027-01-03",
       "day_label": "周日",
@@ -39,8 +29,8 @@
     {
       "date": "2027-01-05",
       "day_label": "周二",
-      "high": 8,
-      "low": 1,
+      "high": 7,
+      "low": 0,
       "weather_code": 3,
       "description": "阴",
       "icon": "~",
@@ -50,7 +40,7 @@
       "date": "2027-01-06",
       "day_label": "周三",
       "high": 8,
-      "low": -2,
+      "low": -3,
       "weather_code": 3,
       "description": "阴",
       "icon": "~",
@@ -59,8 +49,8 @@
     {
       "date": "2027-01-07",
       "day_label": "周四",
-      "high": 3,
-      "low": -2,
+      "high": 2,
+      "low": -4,
       "weather_code": 3,
       "description": "阴",
       "icon": "~",
@@ -69,14 +59,24 @@
     {
       "date": "2027-01-08",
       "day_label": "周五",
-      "high": 5,
-      "low": -3,
+      "high": 4,
+      "low": -4,
       "weather_code": 1,
       "description": "大部晴",
       "icon": "*",
       "precip_prob": 0
+    },
+    {
+      "date": "2027-01-09",
+      "day_label": "周六",
+      "high": 10,
+      "low": -2,
+      "weather_code": 3,
+      "description": "阴",
+      "icon": "~",
+      "precip_prob": 1
     }
   ],
   "rain_alert": "",
-  "fetched_at": "2027-01-01T02:34:01.752885"
+  "fetched_at": "2027-01-02T02:32:40.958217"
 }
